@@ -48,7 +48,12 @@ brick stands in its way. Clear them all and the level is done.
 - **Ultrahard** (since 1.3.0): a second mode with endless levels of its own. Only
   very large figures that grow with every level, a wrong move always blows them
   up, and there are no hints or helps. It opens once levels 1 to 20 are done with
-  concentration switched on. Which level have you reached?
+  concentration switched on. Which level have you reached? Since 1.6.0 its
+  figures come in 13 forms that take turns, each with proportions of its own, so
+  a body you have cleared does not come back; two figures in twelve are hollow.
+- **Free play** (since 1.6.0, once Ultrahard is open): pick any Ultrahard level
+  you have reached and get a new figure of chance every time. The rules are
+  those of Ultrahard, but nothing counts: no level opens and no stars are kept.
 - **Help when you are stuck:** a hint lets a free brick flash; since 1.4.0 the next
   hint has to wait (15 minutes in level 1, a minute more with every level, in
   real time). You can also turn all
@@ -59,7 +64,8 @@ brick stands in its way. Clear them all and the level is done.
 - **Two views** (since 1.4.0): nearly parallel edges, much like an isometric
   drawing, or as an option a wide-angle perspective.
 - **Your level waits:** the level is stored after every move (since 1.4.0) and
-  continued later, one for the normal levels and one for Ultrahard.
+  continued later, one for the normal levels, one for Ultrahard and one figure
+  of free play.
 - **No advertising, no purchases, no account.** The internet is used only to look
   for updates.
 
@@ -72,6 +78,15 @@ Android 9 or later and OpenGL ES 3.0. The app is distributed as an APK from this
 page, outside Google Play, and updates itself from here when you ask it to.
 
 ## What was checked
+
+For version 1.6.0 the new Ultrahard figures were computed for levels 1 to 240:
+no body comes back except the massive cube, two figures in twelve are hollow,
+and every figure can be cleared. Free play was looked at with a test build on a
+Galaxy S10 (Android 16, LineageOS) in which Ultrahard had been opened for the
+test, with taps sent by a tool. The published file was installed over the
+published 1.5.1 on an Android 16 emulator with a progress prepared for the test:
+a normal level left half done was continued, Ultrahard level 73 started anew
+with its new figure. No Ultrahard level was played to its end.
 
 For version 1.5.1 the gestures of two fingers were played by a test tool that
 sends finger movements, not by a hand: zooming, shifting, turning and a hint in
@@ -102,6 +117,9 @@ license to the app. Licenses of the libraries inside the app are listed in
 
 ## Version history
 
+- **1.6.0** (November 29, 2026): Ultrahard figures in 13 forms that take turns
+  and do not come back, fewer hollow ones, the massive cube as a form of its
+  own; free play with a new figure every time.
 - **1.5.1** (November 26, 2026): two fingers shift the view and zoom in on the
   spot between them; the figure turns around what is in the middle of the screen.
 - **1.5.0** (November 24, 2026): German and English, chosen by the phone at first
