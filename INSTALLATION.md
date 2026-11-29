@@ -119,3 +119,11 @@ Results of real updates through the app are recorded here as they are made.
   public one, a level left half done kept, installation permission switched off
   again. In this test the permission was switched on and off with a developer
   tool, not in Android's settings.
+- **November 29, 2026, from 1.5.1 to 1.6.0, Android 16 emulator: completed** in
+  the same way: scan recommended and not requested, first attempt discarded by
+  Android ("App not installed"), second start installed. File identical to the
+  public one. The progress had been prepared for the test (Ultrahard open at
+  level 73) with one level left half done in each row: afterwards the normal
+  level was continued where it had been left, and Ultrahard level 73 was offered
+  from its beginning, as the release text says. Installation permission
+  switched off again, with a developer tool as before.
